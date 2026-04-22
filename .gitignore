@@ -1,5 +1,6 @@
 # generated target project
 quarkus-out/*
+!quarkus-out/.gitkeep
 
 # OS / editor
 .DS_Store
