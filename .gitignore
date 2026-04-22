@@ -1,0 +1,24 @@
+# generated target project
+quarkus-out/*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.class
+
+# Quarkus
+.quarkus/
+
+# logs / env
+*.log
+.env
+.env.*
